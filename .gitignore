@@ -1,0 +1,20 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# clone of the public IJOC repository (https://github.com/INFORMSJoC/2022.0308)
+2022.0308/
+
+# public Bavaria data, downloaded from that repository
+data/users_and_facilities.xlsx
+data/travel_dict.json.pbz2
+
+# local secrets and editor settings
+.env
+.streamlit/secrets.toml
+.claude/
+
+# private correspondence drafts, kept local only
+reply_to_bismark.md

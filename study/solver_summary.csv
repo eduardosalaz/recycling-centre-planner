@@ -1,0 +1,13 @@
+solver,formulation,A_206x139_b70,B_412x279_b70,C_618x558_b70,D_nuremberg_368x234_b50
+gurobi,base,3.8 s,gap 2.49%,gap 0.98%,gap 3.44%
+gurobi,persp,0.6 s,2.6 s,4.2 s,0.9 s
+cplex,base,4.3 s,gap 3.37%,gap 1.27%,gap 4.46%
+cplex,persp,2.3 s,gap 0.00%,gap 0.05%,3.7 s
+xpress,base,gap 0.24%,gap 3.15%,gap 1.19%,gap 8.29%
+xpress,persp,0.4 s,10.9 s,gap 0.00%,5.7 s
+copt,base,9.6 s,gap 0.13%,gap 0.06%,gap 0.04%
+copt,persp,1.4 s,gap 0.00%,gap 0.00%,1.9 s
+mosek,base,gap 0.57%,gap 5.41%,gap 2.58%,gap 7.22%
+mosek,persp,gap 0.13%,gap 0.68%,gap 0.82%,gap 0.08%
+scip,base,11.9 s,gap 24.18%,gap 205.65%,gap 28.63%
+scip,persp,6.7 s,gap 0.23%,gap 0.08%,gap 37.15%
